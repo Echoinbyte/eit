@@ -6,18 +6,8 @@ import { FaGithub, FaLinkedin, FaGlobe } from "react-icons/fa6";
 const teamData = {
   leadership: [
     {
-      name: "Shishir Bashyal",
-      role: "President",
-      specialization: "AI/ML, Overstack, UI/UX",
-      image: "/team/shishir.jpg",
-      social: {
-        github: "wind-surfing",
-        website: "eit.neploom.com",
-      },
-    },
-    {
       name: "Pratish Subedi",
-      role: "Co-President",
+      role: "President",
       specialization: "AI Automation, Fullstack",
       image: "/team/pratish.jpg",
       social: {},
@@ -44,7 +34,7 @@ const teamData = {
     {
       name: "Sambhav Aryal",
       role: "Co-Secretary",
-      specialization: "UI/UX, Overstack, AI Engineer",
+      specialization: "UI/UX, Fullstack, AI Engineer",
       image: "/team/sambhav.jpg",
       social: {
         github: "Echoinbyte",
@@ -142,7 +132,6 @@ const SocialLinks = ({
 const AboutEITContent = () => {
   return (
     <div className="prose prose-lg prose-invert max-w-none mt-16">
-
       <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
         The Entrepreneurship and Innovation Team (EIT) is a dynamic community of
         tech enthusiasts, innovators, and future entrepreneurs dedicated to
