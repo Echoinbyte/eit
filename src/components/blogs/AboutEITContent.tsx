@@ -10,7 +10,9 @@ const teamData = {
       role: "President",
       specialization: "AI Automation, Fullstack",
       image: "/team/pratish.jpg",
-      social: {},
+      social: {
+        linkedin: "ashfordasher09",
+      },
     },
     {
       name: "Suved Gewali",
@@ -37,7 +39,7 @@ const teamData = {
       specialization: "UI/UX, Fullstack, AI Engineer",
       image: "/team/sambhav.jpg",
       social: {
-        github: "Echoinbyte",
+        github: "possiblearyal",
         linkedin: "echoinbyte",
         website: "starbyte.neploom.com",
       },
@@ -48,8 +50,9 @@ const teamData = {
       specialization: "UI/UX, Fullstack",
       image: "/team/rijan.jpg",
       social: {
+        github: "RijanDhakal",
         linkedin: "rijan-dhakal-949199312",
-        website: "bentotodo.netlify.app",
+        website: "kodeflame.tech",
       },
     },
   ],
